@@ -1,4 +1,3 @@
-# A3 — Responsive Layout & Readability Pass
 
 ## 1) Design goals
 The goal of this update was to make the page readable, predictable, responsive and accessible across screen sizes by constraining line length, using consistent spacing and width, and ensuring keyboard and screen-reader usability.
